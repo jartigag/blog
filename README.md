@@ -1,4 +1,4 @@
-# https://jartigag.blog
+# [jartigag.blog](https://jartigag.github.io/blog)
 
 Blog on Jekyll, using my theme [arreando](https://github.com/jartigag/arreando)
 
