@@ -15,7 +15,7 @@ layout: default
   </head>
   <header class="post-header">
     <div class="post-back">
-      <a class="black-link" href="{{ site.url | relative_url }}">
+      <a class="black-link" href="{{ site.baseurl | relative_url }}">
         ← {{ site.arreando.back_to }}
       </a>
     </div>
@@ -34,7 +34,7 @@ layout: default
       </time>
       {%- if page.author -%} •
       <span itemprop="author" itemscope itemtype="http://schema.org/Person">
-        <a class="post-meta" href="{{ site.url }}/about">
+        <a class="post-meta" href="{{ site.baseurl }}/about">
         <span class="p-author h-card" itemprop="name">{{
               page.author | escape
             }}
@@ -73,7 +73,7 @@ layout: default
   {% if site.show-tags %}
       <div class="post-tags">
           {% for tag in page.tags %}
-              <a class="post-tag black-link" href="{{ site.url }}/tags/#{{ tag | slugify }}">{{ tag }}</a>
+              <a class="post-tag black-link" href="{{ site.baseurl }}/tags/#{{ tag | slugify }}">{{ tag }}</a>
           {% endfor %}
       </div>
   {% endif %}
