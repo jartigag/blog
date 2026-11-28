@@ -3,8 +3,8 @@
     <data class="u-url" href="{{ "/" | relative_url }}"></data>
     <div class="wrapper">
               {%- if site.author -%}
-              <p><a class="black-link" href="{{ site.url }}/about">
-                  know more about </a><a href="{{ site.url }}/about">{{ site.author | escape }} ...
+              <p><a class="black-link" href="{{ site.url }}/{{ site.baseurl }}/about">
+                  know more about </a><a href="{{ site.url }}/{{ site.baseurl }}/about">{{ site.author | escape }} ...
 	      </a></p>
               {%- endif -%}
               {%- if site.email -%}
