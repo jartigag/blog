@@ -1,7 +1,8 @@
 title: jartigag.blog                  # The title of the blog
 author: "@jartigag"                   # Your name
 email: javier@artiga.es               # your email shown in the footer
-url: https://jartigag.github.io/blog/ # this is your site's root address.
+url: "https://jartigag.github.io"     # this is your site's root address.
+baseurl: "/blog"
 description: >                        # this means to ignore newlines until "show_excerpts:"
   reconnecting.. 🌐
 favicon: "./favicon.ico" # set the favicon of the site
