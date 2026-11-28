@@ -5,7 +5,7 @@ url: "https://jartigag.github.io"     # this is your site's root address.
 baseurl: "/blog"
 description: >                        # this means to ignore newlines until "show_excerpts:"
   reconnecting.. 🌐
-favicon: "./favicon.ico" # set the favicon of the site
+favicon: "favicon.ico"  # set the favicon of the site
 timezone: Europe/Madrid #  The docs say it has to be the IANA term.
 
 show_excerpts: false # set to true to show excerpts on the homepage
