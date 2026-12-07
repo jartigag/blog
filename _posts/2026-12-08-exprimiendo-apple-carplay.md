@@ -13,8 +13,8 @@ tag:
   - whatsapp
   - telegram
   - email
-mastodonReplies: https://mastodon.social/@jartigag/x
-telegramReplies: https://t.me/jartigag_blog/x
+mastodonReplies: https://mastodon.social/@jartigag/117747532121678265
+telegramReplies: https://t.me/jartigag_blog/121
 ---
 
 Me he pasado a CarPlay. Lo mismo me da [Android Auto](exprimiendo-android-auto) que el de Apple. Todo tiene sus pros y contras.
