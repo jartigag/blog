@@ -1,0 +1,10 @@
+_posts/archive
+_posts/wip
+*swp
+.jekyll-cache/
+.DS_Store
+.directory
+.sass-cache/
+Gemfile.lock
+_site/
+vendor/
